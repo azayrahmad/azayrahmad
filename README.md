@@ -11,8 +11,8 @@ Senior Software Engineer and Retro Tech Enthusiast. I specialize in building ent
 
 ### 📈 GitHub Stats
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=azayrahmad&show_icons=true&theme=nord" alt="Aziz's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azayrahmad&layout=compact&theme=nord" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=azayrahmad&show_icons=true&theme=nord" alt="Aziz's GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=azayrahmad&layout=compact&theme=nord" alt="Top Languages" />
 </p>
 
 ### 🚀 Featured Projects
